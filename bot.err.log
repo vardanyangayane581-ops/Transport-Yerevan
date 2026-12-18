@@ -1,0 +1,520 @@
+2026-12-19 00:41:06,013 INFO __main__ - Application started
+2026-12-19 00:41:06,461 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getMe "HTTP/1.1 200 OK"
+2026-12-19 00:41:06,547 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/deleteWebhook "HTTP/1.1 200 OK"
+2026-12-19 00:41:06,565 INFO apscheduler.scheduler - Scheduler started
+2026-12-19 00:41:06,577 INFO telegram.ext.Application - Application started
+2026-12-19 00:41:16,794 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:41:26,891 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:41:36,962 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:41:47,019 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:41:57,115 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:42:07,193 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:42:17,259 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:42:27,343 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:42:39,192 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:42:49,265 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:42:59,334 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:43:09,406 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:43:19,474 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:43:29,540 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:43:33,750 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:43:33,974 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:43:34,068 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:43:43,830 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:43:52,799 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:43:53,065 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/sendMessage "HTTP/1.1 200 OK"
+2026-12-19 00:43:58,063 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:43:58,172 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/sendMessage "HTTP/1.1 200 OK"
+2026-12-19 00:44:02,915 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:03,024 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/sendMessage "HTTP/1.1 200 OK"
+2026-12-19 00:44:08,831 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:09,065 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:44:09,190 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:44:11,517 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:11,598 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:44:11,692 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:44:16,549 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:16,674 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/sendMessage "HTTP/1.1 200 OK"
+2026-12-19 00:44:26,635 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:27,658 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:27,891 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:44:28,047 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:44:33,072 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:33,307 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:44:33,400 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:44:36,461 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:36,554 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:44:36,648 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:44:38,221 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:38,314 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:44:38,408 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:44:44,906 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:45,140 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:44:45,234 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:44:48,873 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:48,983 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:44:49,092 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:44:55,344 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:55,591 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/sendMessage "HTTP/1.1 200 OK"
+2026-12-19 00:44:59,763 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:44:59,842 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:44:59,935 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:45:03,372 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:45:03,592 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/sendMessage "HTTP/1.1 200 OK"
+2026-12-19 00:45:13,147 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:45:13,381 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/sendMessage "HTTP/1.1 200 OK"
+2026-12-19 00:45:18,798 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:45:19,033 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:45:19,126 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:45:28,891 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:45:38,955 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:45:49,019 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:45:52,773 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:45:53,016 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/sendMessage "HTTP/1.1 200 OK"
+2026-12-19 00:46:02,843 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:13,113 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:23,187 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:31,428 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:31,646 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:46:31,742 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:46:34,212 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:34,294 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:46:34,372 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:46:36,801 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:36,879 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:46:36,971 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:46:42,173 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:42,389 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:46:42,488 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:46:48,336 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:48,554 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:46:48,661 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:46:50,639 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:50,741 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:46:50,853 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:46:52,560 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:52,676 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:46:52,812 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:46:56,739 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:56,820 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:46:56,914 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:46:59,731 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:46:59,904 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:47:00,107 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:47:04,674 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:47:04,799 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:47:04,908 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:47:06,884 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:47:06,978 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-12-19 00:47:07,384 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/editMessageText "HTTP/1.1 200 OK"
+2026-12-19 00:47:16,969 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:47:27,037 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:47:37,095 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:47:47,180 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:47:57,253 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:48:07,331 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:48:17,408 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:48:27,477 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:48:37,548 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:48:47,623 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:48:57,680 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:49:07,765 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:49:17,843 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:49:27,905 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:49:37,977 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:49:48,057 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:49:58,130 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:50:08,203 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:50:18,277 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:50:28,335 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:50:38,417 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:50:48,484 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:50:58,559 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:51:08,621 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:51:18,700 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:51:28,766 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:51:38,842 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:51:48,922 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:51:58,987 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:52:09,071 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:52:19,151 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:52:29,464 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:52:39,545 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:52:49,613 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:52:59,681 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:53:09,753 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:53:19,832 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:53:29,900 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:53:39,978 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:53:50,045 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:54:00,118 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:54:10,187 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:54:20,254 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:54:30,336 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:54:40,422 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:54:50,485 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:55:00,579 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:55:10,649 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:55:20,736 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:55:31,111 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:55:41,182 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:55:51,265 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:56:01,336 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:56:11,411 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:56:21,491 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:56:31,576 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:56:41,639 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:56:51,710 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:57:01,780 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:57:11,854 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:57:21,922 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:57:32,093 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:57:42,169 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:57:52,237 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:58:02,299 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:58:12,383 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:58:22,440 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:58:32,519 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:58:42,593 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:58:52,661 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:59:02,739 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:59:12,825 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:59:22,886 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:59:33,314 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:59:43,390 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 00:59:53,454 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:00:03,546 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:00:13,616 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:00:23,688 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:00:33,769 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:00:43,828 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:00:53,913 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:01:03,989 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:01:14,067 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:01:24,138 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:01:34,200 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:01:44,266 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:01:54,349 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:02:04,426 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:02:14,489 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:02:24,568 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 200 OK"
+2026-12-19 01:02:29,135 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:02:29,138 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-19 01:02:34,302 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:02:34,302 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-19 01:02:40,463 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:02:40,467 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-19 01:02:48,113 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:02:48,113 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-19 01:02:55,001 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:02:55,006 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-19 01:03:05,600 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:03:05,600 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-19 01:03:21,216 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:03:21,325 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-19 01:03:37,002 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:03:37,070 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-19 01:03:58,459 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:03:58,459 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-12-19 01:04:28,383 INFO httpx - HTTP Request: POST https://api.telegram.org/bot9124928609:AAEvEN5M-Oe1_4dEvF0P0LEfetgdqFHrCdc/getUpdates "HTTP/1.1 409 Conflict"
+2026-12-19 01:04:28,386 ERROR telegram.ext.Application - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 115, in network_retry_loop
+    if not await do_action():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 108, in do_action
+    return action_cb_task.result()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_updater.py", line 376, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 658, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 4605, in get_updates
+    await self._post(
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 691, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 362, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\_bot.py", line 720, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 202, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\OneDrive\Рабочий стол\\u057f\u0580\u0561\u0576\u057d\u057a\u0578\u0580\u057f\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 385, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running

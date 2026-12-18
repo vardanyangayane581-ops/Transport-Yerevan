@@ -1,0 +1,4447 @@
+{
+  "types": [
+    {
+      "id": "metro",
+      "icon": "🚇",
+      "name": {
+        "hy": "Մետրո",
+        "ru": "Метро",
+        "en": "Metro"
+      }
+    },
+    {
+      "id": "bus",
+      "icon": "🚌",
+      "name": {
+        "hy": "Ավտոբուս",
+        "ru": "Автобус",
+        "en": "Bus"
+      }
+    },
+    {
+      "id": "trolleybus",
+      "icon": "🚎",
+      "name": {
+        "hy": "Տրոլեյբուս",
+        "ru": "Троллейбус",
+        "en": "Trolleybus"
+      }
+    },
+    {
+      "id": "minibus",
+      "icon": "🚐",
+      "name": {
+        "hy": "Երթուղային",
+        "ru": "Маршрутка",
+        "en": "Minibus"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "metro-m1",
+      "type": "metro",
+      "number": "M1",
+      "name": {
+        "hy": "Կարեն Դեմիրճյանի անվ. մետրոպոլիտեն",
+        "ru": "Метрополитен им. Карена Демирчяна",
+        "en": "Karen Demirchyan Metro"
+      },
+      "from": {
+        "hy": "Բարեկամություն",
+        "ru": "Барекамутюн",
+        "en": "Barekamutyun"
+      },
+      "to": {
+        "hy": "Գարեգին Նժդեհի հրապարակ",
+        "ru": "Площадь Гарегина Нждеги",
+        "en": "Garegin Nzhdeh Sq."
+      },
+      "stops": [
+        {
+          "hy": "Բարեկամություն",
+          "ru": "Барекамутюн",
+          "en": "Barekamutyun"
+        },
+        {
+          "hy": "Մարշալ Բաղրամյան",
+          "ru": "Маршал Баграмян",
+          "en": "Marshal Baghramyan"
+        },
+        {
+          "hy": "Երիտասարդական",
+          "ru": "Еритасардакан",
+          "en": "Yeritasardakan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Զորավար Անդրանիկ",
+          "ru": "Зоравар Андраник",
+          "en": "Zoravar Andranik"
+        },
+        {
+          "hy": "Սասունցի Դավիթ",
+          "ru": "Сасунци Давид",
+          "en": "Sasuntsi David"
+        },
+        {
+          "hy": "Գործարանային",
+          "ru": "Горцаранаин",
+          "en": "Gortsaranayin"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Գարեգին Նժդեհի հրապարակ",
+          "ru": "Площадь Гарегина Нждеги",
+          "en": "Garegin Nzhdeh Sq."
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "23:00",
+        "interval_min": {
+          "peak": 5,
+          "off_peak": 10
+        },
+        "notes": {
+          "hy": "10 կայարան՝ ներառյալ Չարբախի ճյուղը։ Սակագին՝ 150 դրամ։",
+          "ru": "10 станций, включая ответвление на Чарбах. Тариф: 150 драм.",
+          "en": "10 stations in total, including the Charbakh branch. Fare: 150 AMD."
+        }
+      }
+    },
+    {
+      "id": "metro-charbakh",
+      "type": "metro",
+      "number": "M1-Չ",
+      "name": {
+        "hy": "Չարբախի ճյուղ",
+        "ru": "Ответвление на Чарбах",
+        "en": "Charbakh branch"
+      },
+      "from": {
+        "hy": "Շենգավիթ",
+        "ru": "Шенгавит",
+        "en": "Shengavit"
+      },
+      "to": {
+        "hy": "Չարբախ",
+        "ru": "Чарбах",
+        "en": "Charbakh"
+      },
+      "stops": [
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Չարբախ",
+          "ru": "Чарбах",
+          "en": "Charbakh"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "23:00",
+        "interval_min": {
+          "peak": 20,
+          "off_peak": 30
+        },
+        "notes": {
+          "hy": "Ավելի հազվադեպ, քան հիմնական գիծը։ Շենգավիթում փոխադրում։",
+          "ru": "Ходит реже основной линии. Пересадка на Шенгавите.",
+          "en": "Runs less often than the main line. Transfer at Shengavit."
+        }
+      }
+    },
+    {
+      "id": "trolley-t1",
+      "type": "trolleybus",
+      "number": "Տ1",
+      "name": {
+        "hy": "Հ. Նազարյան – Բանգլադեշ",
+        "ru": "Г. Назарян – Бангладеш",
+        "en": "H. Nazaryan – Bangladesh"
+      },
+      "from": {
+        "hy": "Հ. Նազարյան",
+        "ru": "Г. Назарян",
+        "en": "H. Nazaryan"
+      },
+      "to": {
+        "hy": "Բանգլադեշ",
+        "ru": "Бангладеш",
+        "en": "Bangladesh"
+      },
+      "stops": [
+        {
+          "hy": "Հ. Նազարյան",
+          "ru": "Г. Назарян",
+          "en": "H. Nazaryan"
+        },
+        {
+          "hy": "Սևան",
+          "ru": "Севан (ост.)",
+          "en": "Sevan stop"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Մարշալ Բաղրամյան",
+          "ru": "Маршал Баграмян",
+          "en": "Marshal Baghramyan"
+        },
+        {
+          "hy": "Մաշտոց",
+          "ru": "Маштоц",
+          "en": "Mashtots"
+        },
+        {
+          "hy": "Տիգրան Մեծ",
+          "ru": "Тигран Мец",
+          "en": "Tigran Mets"
+        },
+        {
+          "hy": "Բանգլադեշ",
+          "ru": "Бангладеш",
+          "en": "Bangladesh"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "21:30",
+        "interval_min": {
+          "peak": 15,
+          "off_peak": 25
+        }
+      }
+    },
+    {
+      "id": "trolley-t2",
+      "type": "trolleybus",
+      "number": "Տ2",
+      "name": {
+        "hy": "Արաբկիր – Հանրապետության հրապ.",
+        "ru": "Арабкир – Площадь Республики",
+        "en": "Arabkir – Republic Sq."
+      },
+      "from": {
+        "hy": "Արաբկիր",
+        "ru": "Арабкир",
+        "en": "Arabkir"
+      },
+      "to": {
+        "hy": "Հանրապետության հրապարակ",
+        "ru": "Площадь Республики",
+        "en": "Republic Square"
+      },
+      "stops": [
+        {
+          "hy": "Արաբկիր",
+          "ru": "Арабкир",
+          "en": "Arabkir"
+        },
+        {
+          "hy": "Կիևյան",
+          "ru": "Киевян",
+          "en": "Kievyan"
+        },
+        {
+          "hy": "Բարեկամություն",
+          "ru": "Барекамутюн",
+          "en": "Barekamutyun"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "21:30",
+        "interval_min": {
+          "peak": 15,
+          "off_peak": 25
+        }
+      }
+    },
+    {
+      "id": "trolley-t3",
+      "type": "trolleybus",
+      "number": "Տ3",
+      "name": {
+        "hy": "Նոր Նորք 9 – Հանրապետության հրապ.",
+        "ru": "Нор Норк 9 – Площадь Республики",
+        "en": "Nor Nork 9 – Republic Sq."
+      },
+      "from": {
+        "hy": "Նոր Նորք 9",
+        "ru": "Нор Норк 9",
+        "en": "Nor Nork 9"
+      },
+      "to": {
+        "hy": "Հանրապետության հրապարակ",
+        "ru": "Площадь Республики",
+        "en": "Republic Square"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 9",
+          "ru": "Нор Норк 9",
+          "en": "Nor Nork 9"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Ազատության հրապ.",
+          "ru": "пл. Азатутян",
+          "en": "Azatutyan Sq."
+        },
+        {
+          "hy": "Տերյան",
+          "ru": "Терян",
+          "en": "Teryan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "21:30",
+        "interval_min": {
+          "peak": 15,
+          "off_peak": 25
+        }
+      }
+    },
+    {
+      "id": "trolley-t4",
+      "type": "trolleybus",
+      "number": "Տ4",
+      "name": {
+        "hy": "Մալաթիա – Հանրապետության հրապ.",
+        "ru": "Малатия – Площадь Республики",
+        "en": "Malatia – Republic Sq."
+      },
+      "from": {
+        "hy": "Մալաթիա-Սեբաստիա",
+        "ru": "Малатия-Себастия",
+        "en": "Malatia-Sebastia"
+      },
+      "to": {
+        "hy": "Հանրապետության հրապարակ",
+        "ru": "Площадь Республики",
+        "en": "Republic Square"
+      },
+      "stops": [
+        {
+          "hy": "Մալաթիա-Սեբաստիա",
+          "ru": "Малатия-Себастия",
+          "en": "Malatia-Sebastia"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Սասունցի Դավիթ կայարան",
+          "ru": "Вокзал Сасунци Давид",
+          "en": "Sasuntsi David station"
+        },
+        {
+          "hy": "Խորենացի",
+          "ru": "Хоренаци",
+          "en": "Khorenatsi"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "21:30",
+        "interval_min": {
+          "peak": 15,
+          "off_peak": 25
+        }
+      }
+    },
+    {
+      "id": "trolley-t5",
+      "type": "trolleybus",
+      "number": "Տ5",
+      "name": {
+        "hy": "Էրեբունի – Երիտասարդական",
+        "ru": "Эребуни – Еритасардакан",
+        "en": "Erebuni – Yeritasardakan"
+      },
+      "from": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "to": {
+        "hy": "Երիտասարդական",
+        "ru": "Еритасардакан",
+        "en": "Yeritasardakan"
+      },
+      "stops": [
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        },
+        {
+          "hy": "Նուբարաշեն խճուղի",
+          "ru": "Нубарашенское шоссе",
+          "en": "Nubarashen Hwy."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Երիտասարդական",
+          "ru": "Еритасардакан",
+          "en": "Yeritasardakan"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "21:30",
+        "interval_min": {
+          "peak": 15,
+          "off_peak": 25
+        }
+      }
+    },
+    {
+      "id": "bus-1",
+      "type": "bus",
+      "number": "1",
+      "name": {
+        "hy": "Չաուշ հրապարակ – «Գազպրոմ Արմենիա»",
+        "ru": "Площадь Чауш – «Газпром Армения»",
+        "en": "Chaush Square – Gazprom Armenia"
+      },
+      "from": {
+        "hy": "Չաուշ հրապարակ",
+        "ru": "Площадь Чауш",
+        "en": "Chaush Square"
+      },
+      "to": {
+        "hy": "«Գազպրոմ Արմենիա»",
+        "ru": "«Газпром Армения»",
+        "en": "Gazprom Armenia"
+      },
+      "stops": [
+        {
+          "hy": "Չաուշ հրապարակ",
+          "ru": "Площадь Чауш",
+          "en": "Chaush Square"
+        },
+        {
+          "hy": "Մաշտոց",
+          "ru": "Маштоц",
+          "en": "Mashtots"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "«Գազպրոմ Արմենիա»",
+          "ru": "«Газпром Армения»",
+          "en": "Gazprom Armenia"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-2",
+      "type": "bus",
+      "number": "2",
+      "name": {
+        "hy": "Էրեբունի օդանավակայան – Հարավ-արևմտյան թաղ.",
+        "ru": "Аэропорт Эребуни – Юго-Западный м-н",
+        "en": "Erebuni Airport – South-West district"
+      },
+      "from": {
+        "hy": "Էրեբունի օդանավակայան",
+        "ru": "Аэропорт Эребуни",
+        "en": "Erebuni Airport"
+      },
+      "to": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "stops": [
+        {
+          "hy": "Էրեբունի օդանավակայան",
+          "ru": "Аэропорт Эребуни",
+          "en": "Erebuni Airport"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-3",
+      "type": "bus",
+      "number": "3",
+      "name": {
+        "hy": "Հարավ-արևմտյան թաղ. – Նոր Նորք 9",
+        "ru": "Юго-Западный м-н – Нор Норк 9",
+        "en": "South-West district – Nor Nork 9"
+      },
+      "from": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "to": {
+        "hy": "Նոր Նորք 9",
+        "ru": "Нор Норк 9",
+        "en": "Nor Nork 9"
+      },
+      "stops": [
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Նոր Նորք 9",
+          "ru": "Нор Норк 9",
+          "en": "Nor Nork 9"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-4",
+      "type": "bus",
+      "number": "4",
+      "name": {
+        "hy": "Ջրվեժ – Վերին Չարբախ",
+        "ru": "Джрвеж – Верхний Чарбах",
+        "en": "Jrvezh – Verin Charbakh"
+      },
+      "from": {
+        "hy": "Ջրվեժ",
+        "ru": "Джрвеж",
+        "en": "Jrvezh"
+      },
+      "to": {
+        "hy": "Վերին Չարբախ",
+        "ru": "Верхний Чарбах",
+        "en": "Verin Charbakh"
+      },
+      "stops": [
+        {
+          "hy": "Ջրվեժ",
+          "ru": "Джрвеж",
+          "en": "Jrvezh"
+        },
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Վերին Չարբախ",
+          "ru": "Верхний Чарбах",
+          "en": "Verin Charbakh"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-5",
+      "type": "bus",
+      "number": "5",
+      "name": {
+        "hy": "Ջրվեժ – Կենտրոնական ավտոկայան",
+        "ru": "Джрвеж – Центральный автовокзал",
+        "en": "Jrvezh – Central bus station"
+      },
+      "from": {
+        "hy": "Ջրվեժ",
+        "ru": "Джрвеж",
+        "en": "Jrvezh"
+      },
+      "to": {
+        "hy": "Կենտրոնական ավտոկայան",
+        "ru": "Центральный автовокзал",
+        "en": "Central bus station"
+      },
+      "stops": [
+        {
+          "hy": "Ջրվեժ",
+          "ru": "Джрвеж",
+          "en": "Jrvezh"
+        },
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Կենտրոնական ավտոկայան",
+          "ru": "Центральный автовокзал",
+          "en": "Central bus station"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-6",
+      "type": "bus",
+      "number": "6",
+      "name": {
+        "hy": "Նոր Խարբերդ – «Միկա» մարզադաշտ",
+        "ru": "Нор Харберд – Стадион «Мика»",
+        "en": "Nor Kharberd – Mika Stadium"
+      },
+      "from": {
+        "hy": "Նոր Խարբերդ",
+        "ru": "Нор Харберд",
+        "en": "Nor Kharberd"
+      },
+      "to": {
+        "hy": "«Միկա» մարզադաշտ",
+        "ru": "Стадион «Мика»",
+        "en": "Mika Stadium"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Խարբերդ",
+          "ru": "Нор Харберд",
+          "en": "Nor Kharberd"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "«Միկա» մարզադաշտ",
+          "ru": "Стадион «Мика»",
+          "en": "Mika Stadium"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-7",
+      "type": "bus",
+      "number": "7",
+      "name": {
+        "hy": "Նազարբեկյան թաղ. – Զավարյան փող.",
+        "ru": "м-н Назарбекян – ул. Заваряна",
+        "en": "Nazarbekyan district – Zavaryan Str."
+      },
+      "from": {
+        "hy": "Նազարբեկյան թաղ.",
+        "ru": "м-н Назарбекян",
+        "en": "Nazarbekyan district"
+      },
+      "to": {
+        "hy": "Զավարյան փող.",
+        "ru": "ул. Заваряна",
+        "en": "Zavaryan Str."
+      },
+      "stops": [
+        {
+          "hy": "Նազարբեկյան թաղ.",
+          "ru": "м-н Назарбекян",
+          "en": "Nazarbekyan district"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Զավարյան փող.",
+          "ru": "ул. Заваряна",
+          "en": "Zavaryan Str."
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-8",
+      "type": "bus",
+      "number": "8",
+      "name": {
+        "hy": "Դավթաշեն 4-րդ թաղ. – Նոր Նորք 9",
+        "ru": "Давташен 4-й м-н – Нор Норк 9",
+        "en": "Davtashen 4th – Nor Nork 9"
+      },
+      "from": {
+        "hy": "Դավթաշեն 4-րդ թաղ.",
+        "ru": "Давташен 4-й м-н",
+        "en": "Davtashen 4th"
+      },
+      "to": {
+        "hy": "Նոր Նորք 9",
+        "ru": "Нор Норк 9",
+        "en": "Nor Nork 9"
+      },
+      "stops": [
+        {
+          "hy": "Դավթաշեն 4-րդ թաղ.",
+          "ru": "Давташен 4-й м-н",
+          "en": "Davtashen 4th"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Տերյան",
+          "ru": "Терян",
+          "en": "Teryan"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Նոր Նորք 9",
+          "ru": "Нор Норк 9",
+          "en": "Nor Nork 9"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-10",
+      "type": "bus",
+      "number": "10",
+      "name": {
+        "hy": "Նուբարաշեն – Քանաքեռ ՋԷԿ",
+        "ru": "Нубарашен – Канакер ТЭЦ",
+        "en": "Nubarashen – Kanaker TETs"
+      },
+      "from": {
+        "hy": "Նուբարաշեն",
+        "ru": "Нубарашен",
+        "en": "Nubarashen"
+      },
+      "to": {
+        "hy": "Քանաքեռ ՋԷԿ",
+        "ru": "Канакер ТЭЦ",
+        "en": "Kanaker TETs"
+      },
+      "stops": [
+        {
+          "hy": "Նուբարաշեն",
+          "ru": "Нубарашен",
+          "en": "Nubarashen"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Արաբկիր",
+          "ru": "Арабкир",
+          "en": "Arabkir"
+        },
+        {
+          "hy": "Քանաքեռ ՋԷԿ",
+          "ru": "Канакер ТЭЦ",
+          "en": "Kanaker TETs"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-11",
+      "type": "bus",
+      "number": "11",
+      "name": {
+        "hy": "Քանաքեռ ՋԷԿ – «Միկա» մարզադաշտ",
+        "ru": "Канакер ТЭЦ – Стадион «Мика»",
+        "en": "Kanaker TETs – Mika Stadium"
+      },
+      "from": {
+        "hy": "Քանաքեռ ՋԷԿ",
+        "ru": "Канакер ТЭЦ",
+        "en": "Kanaker TETs"
+      },
+      "to": {
+        "hy": "«Միկա» մարզադաշտ",
+        "ru": "Стадион «Мика»",
+        "en": "Mika Stadium"
+      },
+      "stops": [
+        {
+          "hy": "Քանաքեռ ՋԷԿ",
+          "ru": "Канакер ТЭЦ",
+          "en": "Kanaker TETs"
+        },
+        {
+          "hy": "Արաբկիր",
+          "ru": "Арабкир",
+          "en": "Arabkir"
+        },
+        {
+          "hy": "Տերյան",
+          "ru": "Терян",
+          "en": "Teryan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "«Միկա» մարզադաշտ",
+          "ru": "Стадион «Мика»",
+          "en": "Mika Stadium"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-12",
+      "type": "bus",
+      "number": "12",
+      "name": {
+        "hy": "Աերացիա – Դավթաշեն 4-րդ թաղ.",
+        "ru": "Аэрация – Давташен 4-й м-н",
+        "en": "Aeratsia – Davtashen 4th"
+      },
+      "from": {
+        "hy": "Աերացիա",
+        "ru": "Аэрация",
+        "en": "Aeratsia"
+      },
+      "to": {
+        "hy": "Դավթաշեն 4-րդ թաղ.",
+        "ru": "Давташен 4-й м-н",
+        "en": "Davtashen 4th"
+      },
+      "stops": [
+        {
+          "hy": "Աերացիա",
+          "ru": "Аэрация",
+          "en": "Aeratsia"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Դավթաշեն 4-րդ թաղ.",
+          "ru": "Давташен 4-й м-н",
+          "en": "Davtashen 4th"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-13",
+      "type": "bus",
+      "number": "13",
+      "name": {
+        "hy": "«Գազպրոմ Արմենիա» – Սարի թաղ",
+        "ru": "«Газпром Армения» – Сари Тах",
+        "en": "Gazprom Armenia – Sari Tagh"
+      },
+      "from": {
+        "hy": "«Գազպրոմ Արմենիա»",
+        "ru": "«Газпром Армения»",
+        "en": "Gazprom Armenia"
+      },
+      "to": {
+        "hy": "Սարի թաղ",
+        "ru": "Сари Тах",
+        "en": "Sari Tagh"
+      },
+      "stops": [
+        {
+          "hy": "«Գազպրոմ Արմենիա»",
+          "ru": "«Газпром Армения»",
+          "en": "Gazprom Armenia"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Սարի թաղ",
+          "ru": "Сари Тах",
+          "en": "Sari Tagh"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-14",
+      "type": "bus",
+      "number": "14",
+      "name": {
+        "hy": "Զեյթուն – Ներքին Չարբախ",
+        "ru": "Зейтун – Нижний Чарбах",
+        "en": "Zeytun – Nerkin Charbakh"
+      },
+      "from": {
+        "hy": "Զեյթուն",
+        "ru": "Зейтун",
+        "en": "Zeytun"
+      },
+      "to": {
+        "hy": "Ներքին Չարբախ",
+        "ru": "Нижний Чарбах",
+        "en": "Nerkin Charbakh"
+      },
+      "stops": [
+        {
+          "hy": "Զեյթուն",
+          "ru": "Зейтун",
+          "en": "Zeytun"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Ներքին Չարբախ",
+          "ru": "Нижний Чарбах",
+          "en": "Nerkin Charbakh"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-15",
+      "type": "bus",
+      "number": "15",
+      "name": {
+        "hy": "Նոր Նորք 4 – Աերացիա",
+        "ru": "Нор Норк 4 – Аэрация",
+        "en": "Nor Nork 4 – Aeratsia"
+      },
+      "from": {
+        "hy": "Նոր Նորք 4",
+        "ru": "Нор Норк 4",
+        "en": "Nor Nork 4"
+      },
+      "to": {
+        "hy": "Աերացիա",
+        "ru": "Аэрация",
+        "en": "Aeratsia"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 4",
+          "ru": "Нор Норк 4",
+          "en": "Nor Nork 4"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Աերացիա",
+          "ru": "Аэрация",
+          "en": "Aeratsia"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-16",
+      "type": "bus",
+      "number": "16",
+      "name": {
+        "hy": "Գործարանային – Աղի հանքավայր",
+        "ru": "Горцаранаин – Соляной рудник",
+        "en": "Gortsaranayin – Salt Mine"
+      },
+      "from": {
+        "hy": "Գործարանային",
+        "ru": "Горцаранаин",
+        "en": "Gortsaranayin"
+      },
+      "to": {
+        "hy": "Աղի հանքավայր",
+        "ru": "Соляной рудник",
+        "en": "Salt Mine"
+      },
+      "stops": [
+        {
+          "hy": "Գործարանային",
+          "ru": "Горцаранаин",
+          "en": "Gortsaranayin"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Աղի հանքավայր",
+          "ru": "Соляной рудник",
+          "en": "Salt Mine"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-17",
+      "type": "bus",
+      "number": "17",
+      "name": {
+        "hy": "Ավան – Դավթաշեն 4-րդ թաղ.",
+        "ru": "Аван – Давташен 4-й м-н",
+        "en": "Avan – Davtashen 4th"
+      },
+      "from": {
+        "hy": "Ավան",
+        "ru": "Аван",
+        "en": "Avan"
+      },
+      "to": {
+        "hy": "Դավթաշեն 4-րդ թաղ.",
+        "ru": "Давташен 4-й м-н",
+        "en": "Davtashen 4th"
+      },
+      "stops": [
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Զեյթուն",
+          "ru": "Зейтун",
+          "en": "Zeytun"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Դավթաշեն 4-րդ թաղ.",
+          "ru": "Давташен 4-й м-н",
+          "en": "Davtashen 4th"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-18",
+      "type": "bus",
+      "number": "18",
+      "name": {
+        "hy": "Սիլիկյան – Վարդաշեն",
+        "ru": "Силикян – Вардашен",
+        "en": "Silikyan – Vardashen"
+      },
+      "from": {
+        "hy": "Սիլիկյան",
+        "ru": "Силикян",
+        "en": "Silikyan"
+      },
+      "to": {
+        "hy": "Վարդաշեն",
+        "ru": "Вардашен",
+        "en": "Vardashen"
+      },
+      "stops": [
+        {
+          "hy": "Սիլիկյան",
+          "ru": "Силикян",
+          "en": "Silikyan"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Բարեկամություն",
+          "ru": "Барекамутюн",
+          "en": "Barekamutyun"
+        },
+        {
+          "hy": "Մաշտոց",
+          "ru": "Маштоц",
+          "en": "Mashtots"
+        },
+        {
+          "hy": "Վարդաշեն",
+          "ru": "Вардашен",
+          "en": "Vardashen"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-20",
+      "type": "bus",
+      "number": "20",
+      "name": {
+        "hy": "Նոր Նորք 7 – Քաղաքապետարան",
+        "ru": "Нор Норк 7 – Мэрия",
+        "en": "Nor Nork 7 – Yerevan Municipality"
+      },
+      "from": {
+        "hy": "Նոր Նորք 7",
+        "ru": "Нор Норк 7",
+        "en": "Nor Nork 7"
+      },
+      "to": {
+        "hy": "Քաղաքապետարան",
+        "ru": "Мэрия",
+        "en": "Yerevan Municipality"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 7",
+          "ru": "Нор Норк 7",
+          "en": "Nor Nork 7"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Քաղաքապետարան",
+          "ru": "Мэрия",
+          "en": "Yerevan Municipality"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-22",
+      "type": "bus",
+      "number": "22",
+      "name": {
+        "hy": "Նոր Նորք 9 – Էրեբունի թաղ.",
+        "ru": "Нор Норк 9 – Эребуни",
+        "en": "Nor Nork 9 – Erebuni district"
+      },
+      "from": {
+        "hy": "Նոր Նորք 9",
+        "ru": "Нор Норк 9",
+        "en": "Nor Nork 9"
+      },
+      "to": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 9",
+          "ru": "Нор Норк 9",
+          "en": "Nor Nork 9"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-23",
+      "type": "bus",
+      "number": "23",
+      "name": {
+        "hy": "Էներգետիկների Բնավան – Նոր Նորք 6",
+        "ru": "Посёлок Энергетиков – Нор Норк 6",
+        "en": "Energetikneri Banavan – Nor Nork 6"
+      },
+      "from": {
+        "hy": "Էներգետիկների Բնավան",
+        "ru": "Посёлок Энергетиков",
+        "en": "Energetikneri Banavan"
+      },
+      "to": {
+        "hy": "Նոր Նորք 6",
+        "ru": "Нор Норк 6",
+        "en": "Nor Nork 6"
+      },
+      "stops": [
+        {
+          "hy": "Էներգետիկների Բնավան",
+          "ru": "Посёлок Энергетиков",
+          "en": "Energetikneri Banavan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Նոր Նորք 6",
+          "ru": "Нор Норк 6",
+          "en": "Nor Nork 6"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-25",
+      "type": "bus",
+      "number": "25",
+      "name": {
+        "hy": "Զեյթուն – Պռոշյան",
+        "ru": "Зейтун – Прошян",
+        "en": "Zeytun – Proshyan"
+      },
+      "from": {
+        "hy": "Զեյթուն",
+        "ru": "Зейтун",
+        "en": "Zeytun"
+      },
+      "to": {
+        "hy": "Պռոշյան",
+        "ru": "Прошян",
+        "en": "Proshyan"
+      },
+      "stops": [
+        {
+          "hy": "Զեյթուն",
+          "ru": "Зейтун",
+          "en": "Zeytun"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Պռոշյան",
+          "ru": "Прошян",
+          "en": "Proshyan"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-27",
+      "type": "bus",
+      "number": "27",
+      "name": {
+        "hy": "Նորաշեն – Հեռուստակենտրոն",
+        "ru": "Норашен – Телецентр",
+        "en": "Norashen district – TV Centre"
+      },
+      "from": {
+        "hy": "Նորաշեն",
+        "ru": "Норашен",
+        "en": "Norashen district"
+      },
+      "to": {
+        "hy": "Հեռուստակենտրոն",
+        "ru": "Телецентр",
+        "en": "TV Centre"
+      },
+      "stops": [
+        {
+          "hy": "Նորաշեն",
+          "ru": "Норашен",
+          "en": "Norashen district"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Հեռուստակենտրոն",
+          "ru": "Телецентр",
+          "en": "TV Centre"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-28",
+      "type": "bus",
+      "number": "28",
+      "name": {
+        "hy": "Նոր Նորք 8 – Հույսի Ավան",
+        "ru": "Нор Норк 8 – Уйси Аван",
+        "en": "Nor Nork 8 – Huysi Avan"
+      },
+      "from": {
+        "hy": "Նոր Նորք 8",
+        "ru": "Нор Норк 8",
+        "en": "Nor Nork 8"
+      },
+      "to": {
+        "hy": "Հույսի Ավան",
+        "ru": "Уйси Аван",
+        "en": "Huysi Avan"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 8",
+          "ru": "Нор Норк 8",
+          "en": "Nor Nork 8"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Հույսի Ավան",
+          "ru": "Уйси Аван",
+          "en": "Huysi Avan"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-29",
+      "type": "bus",
+      "number": "29",
+      "name": {
+        "hy": "Ավան – Ներքին Շենգավիթ",
+        "ru": "Аван – Нижний Шенгавит",
+        "en": "Avan – Nerkin Shengavit"
+      },
+      "from": {
+        "hy": "Ավան",
+        "ru": "Аван",
+        "en": "Avan"
+      },
+      "to": {
+        "hy": "Ներքին Շենգավիթ",
+        "ru": "Нижний Шенгавит",
+        "en": "Nerkin Shengavit"
+      },
+      "stops": [
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Զեյթուն",
+          "ru": "Зейтун",
+          "en": "Zeytun"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Ներքին Շենգավիթ",
+          "ru": "Нижний Шенгавит",
+          "en": "Nerkin Shengavit"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-30",
+      "type": "bus",
+      "number": "30",
+      "name": {
+        "hy": "Հարավ-արևմտյան թաղ. – Շամպայն գինիների գործարան",
+        "ru": "Юго-Западный м-н – Завод шампанских вин",
+        "en": "South-West district – Champagne Factory"
+      },
+      "from": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "to": {
+        "hy": "Շամպայն գինիների գործարան",
+        "ru": "Завод шампанских вин",
+        "en": "Champagne Factory"
+      },
+      "stops": [
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շամպայն գինիների գործարան",
+          "ru": "Завод шампанских вин",
+          "en": "Champagne Factory"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-31",
+      "type": "bus",
+      "number": "31",
+      "name": {
+        "hy": "Դավթաշեն 4-րդ թաղ. – Ջրվեժ",
+        "ru": "Давташен 4-й м-н – Джрвеж",
+        "en": "Davtashen 4th – Jrvezh"
+      },
+      "from": {
+        "hy": "Դավթաշեն 4-րդ թաղ.",
+        "ru": "Давташен 4-й м-н",
+        "en": "Davtashen 4th"
+      },
+      "to": {
+        "hy": "Ջրվեժ",
+        "ru": "Джрвеж",
+        "en": "Jrvezh"
+      },
+      "stops": [
+        {
+          "hy": "Դավթաշեն 4-րդ թաղ.",
+          "ru": "Давташен 4-й м-н",
+          "en": "Davtashen 4th"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Ջրվեժ",
+          "ru": "Джрвеж",
+          "en": "Jrvezh"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-32",
+      "type": "bus",
+      "number": "32",
+      "name": {
+        "hy": "Նազարբեկյան թաղ. – Զեյթուն",
+        "ru": "м-н Назарбекян – Зейтун",
+        "en": "Nazarbekyan district – Zeytun"
+      },
+      "from": {
+        "hy": "Նազարբեկյան թաղ.",
+        "ru": "м-н Назарбекян",
+        "en": "Nazarbekyan district"
+      },
+      "to": {
+        "hy": "Զեյթուն",
+        "ru": "Зейтун",
+        "en": "Zeytun"
+      },
+      "stops": [
+        {
+          "hy": "Նազարբեկյան թաղ.",
+          "ru": "м-н Назарбекян",
+          "en": "Nazarbekyan district"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Զեյթուն",
+          "ru": "Зейтун",
+          "en": "Zeytun"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-33",
+      "type": "bus",
+      "number": "33",
+      "name": {
+        "hy": "Դավթաշեն 4-րդ թաղ. – Նոր Խարբերդ",
+        "ru": "Давташен 4-й м-н – Нор Харберд",
+        "en": "Davtashen 4th – Nor Kharberd"
+      },
+      "from": {
+        "hy": "Դավթաշեն 4-րդ թաղ.",
+        "ru": "Давташен 4-й м-н",
+        "en": "Davtashen 4th"
+      },
+      "to": {
+        "hy": "Նոր Խարբերդ",
+        "ru": "Нор Харберд",
+        "en": "Nor Kharberd"
+      },
+      "stops": [
+        {
+          "hy": "Դավթաշեն 4-րդ թաղ.",
+          "ru": "Давташен 4-й м-н",
+          "en": "Davtashen 4th"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Նոր Խարբերդ",
+          "ru": "Нор Харберд",
+          "en": "Nor Kharberd"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-34",
+      "type": "bus",
+      "number": "34",
+      "name": {
+        "hy": "Ներքին Շենգավիթ – Դավթաշեն 4-րդ թաղ.",
+        "ru": "Нижний Шенгавит – Давташен 4-й м-н",
+        "en": "Nerkin Shengavit – Davtashen 4th"
+      },
+      "from": {
+        "hy": "Ներքին Շենգավիթ",
+        "ru": "Нижний Шенгавит",
+        "en": "Nerkin Shengavit"
+      },
+      "to": {
+        "hy": "Դավթաշեն 4-րդ թաղ.",
+        "ru": "Давташен 4-й м-н",
+        "en": "Davtashen 4th"
+      },
+      "stops": [
+        {
+          "hy": "Ներքին Շենգավիթ",
+          "ru": "Нижний Шенгавит",
+          "en": "Nerkin Shengavit"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Մաշտոց",
+          "ru": "Маштоц",
+          "en": "Mashtots"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Դավթաշեն 4-րդ թաղ.",
+          "ru": "Давташен 4-й м-н",
+          "en": "Davtashen 4th"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-35",
+      "type": "bus",
+      "number": "35",
+      "name": {
+        "hy": "Նոր Նորք 5 – Հարավ-արևմտյան թաղ.",
+        "ru": "Нор Норк 5 – Юго-Западный м-н",
+        "en": "Nor Nork 5 – South-West district"
+      },
+      "from": {
+        "hy": "Նոր Նորք 5",
+        "ru": "Нор Норк 5",
+        "en": "Nor Nork 5"
+      },
+      "to": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 5",
+          "ru": "Нор Норк 5",
+          "en": "Nor Nork 5"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-36",
+      "type": "bus",
+      "number": "36",
+      "name": {
+        "hy": "Հարավ-արևմտյան թաղ. – Նոր Նորք 9",
+        "ru": "Юго-Западный м-н – Нор Норк 9",
+        "en": "South-West district – Nor Nork 9"
+      },
+      "from": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "to": {
+        "hy": "Նոր Նորք 9",
+        "ru": "Нор Норк 9",
+        "en": "Nor Nork 9"
+      },
+      "stops": [
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Նոր Նորք 9",
+          "ru": "Нор Норк 9",
+          "en": "Nor Nork 9"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-37",
+      "type": "bus",
+      "number": "37",
+      "name": {
+        "hy": "«Էլեկտրոն» գործարան – Էրեբունի թաղ.",
+        "ru": "завод «Электрон» – Эребуни",
+        "en": "Electron Factory – Erebuni district"
+      },
+      "from": {
+        "hy": "«Էլեկտրոն» գործարան",
+        "ru": "завод «Электрон»",
+        "en": "Electron Factory"
+      },
+      "to": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "stops": [
+        {
+          "hy": "«Էլեկտրոն» գործարան",
+          "ru": "завод «Электрон»",
+          "en": "Electron Factory"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-38",
+      "type": "bus",
+      "number": "38",
+      "name": {
+        "hy": "Պրոթեզաշինական կենտրոն – Ջրաշեն",
+        "ru": "Протезный центр – Джрашен",
+        "en": "Prosthesis Centre – Jrashen"
+      },
+      "from": {
+        "hy": "Պրոթեզաշինական կենտրոն",
+        "ru": "Протезный центр",
+        "en": "Prosthesis Centre"
+      },
+      "to": {
+        "hy": "Ջրաշեն",
+        "ru": "Джрашен",
+        "en": "Jrashen"
+      },
+      "stops": [
+        {
+          "hy": "Պրոթեզաշինական կենտրոն",
+          "ru": "Протезный центр",
+          "en": "Prosthesis Centre"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Ջրաշեն",
+          "ru": "Джрашен",
+          "en": "Jrashen"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-39",
+      "type": "bus",
+      "number": "39",
+      "name": {
+        "hy": "Նորաշեն – Էրեբունի թաղ.",
+        "ru": "Норашен – Эребуни",
+        "en": "Norashen district – Erebuni district"
+      },
+      "from": {
+        "hy": "Նորաշեն",
+        "ru": "Норашен",
+        "en": "Norashen district"
+      },
+      "to": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "stops": [
+        {
+          "hy": "Նորաշեն",
+          "ru": "Норашен",
+          "en": "Norashen district"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-40",
+      "type": "bus",
+      "number": "40",
+      "name": {
+        "hy": "Հարավ-արևմտյան թաղ. – Զեյթուն",
+        "ru": "Юго-Западный м-н – Зейтун",
+        "en": "South-West district – Zeytun"
+      },
+      "from": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "to": {
+        "hy": "Զեյթուն",
+        "ru": "Зейтун",
+        "en": "Zeytun"
+      },
+      "stops": [
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Զեյթուն",
+          "ru": "Зейтун",
+          "en": "Zeytun"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-41",
+      "type": "bus",
+      "number": "41",
+      "name": {
+        "hy": "Ավան – Էրեբունի թաղ.",
+        "ru": "Аван – Эребуни",
+        "en": "Avan – Erebuni district"
+      },
+      "from": {
+        "hy": "Ավան",
+        "ru": "Аван",
+        "en": "Avan"
+      },
+      "to": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "stops": [
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Զեյթուն",
+          "ru": "Зейтун",
+          "en": "Zeytun"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-42",
+      "type": "bus",
+      "number": "42",
+      "name": {
+        "hy": "Նոր Նորք 8 – «Արաքս» մարզադաշտ",
+        "ru": "Нор Норк 8 – Стадион «Аракс»",
+        "en": "Nor Nork 8 – Araks Stadium"
+      },
+      "from": {
+        "hy": "Նոր Նորք 8",
+        "ru": "Нор Норк 8",
+        "en": "Nor Nork 8"
+      },
+      "to": {
+        "hy": "«Արաքս» մարզադաշտ",
+        "ru": "Стадион «Аракс»",
+        "en": "Araks Stadium"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 8",
+          "ru": "Нор Норк 8",
+          "en": "Nor Nork 8"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "«Արաքս» մարզադաշտ",
+          "ru": "Стадион «Аракс»",
+          "en": "Araks Stadium"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-43",
+      "type": "bus",
+      "number": "43",
+      "name": {
+        "hy": "Աերացիա – Միքայելյան հիվանդանոց",
+        "ru": "Аэрация – Больница Микаеляна",
+        "en": "Aeratsia – Mikayelyan Hospital"
+      },
+      "from": {
+        "hy": "Աերացիա",
+        "ru": "Аэрация",
+        "en": "Aeratsia"
+      },
+      "to": {
+        "hy": "Միքայելյան հիվանդանոց",
+        "ru": "Больница Микаеляна",
+        "en": "Mikayelyan Hospital"
+      },
+      "stops": [
+        {
+          "hy": "Աերացիա",
+          "ru": "Аэрация",
+          "en": "Aeratsia"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Միքայելյան հիվանդանոց",
+          "ru": "Больница Микаеляна",
+          "en": "Mikayelyan Hospital"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-44",
+      "type": "bus",
+      "number": "44",
+      "name": {
+        "hy": "Հարավ-արևմտյան թաղ. – Նոր Նորք 3",
+        "ru": "Юго-Западный м-н – Нор Норк 3",
+        "en": "South-West district – Nor Nork 3"
+      },
+      "from": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "to": {
+        "hy": "Նոր Նորք 3",
+        "ru": "Нор Норк 3",
+        "en": "Nor Nork 3"
+      },
+      "stops": [
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Նոր Նորք 3",
+          "ru": "Нор Норк 3",
+          "en": "Nor Nork 3"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-45",
+      "type": "bus",
+      "number": "45",
+      "name": {
+        "hy": "Մառաշ – Դավթաշեն 4-րդ թաղ.",
+        "ru": "Мараш – Давташен 4-й м-н",
+        "en": "Marash – Davtashen 4th"
+      },
+      "from": {
+        "hy": "Մառաշ",
+        "ru": "Мараш",
+        "en": "Marash"
+      },
+      "to": {
+        "hy": "Դավթաշեն 4-րդ թաղ.",
+        "ru": "Давташен 4-й м-н",
+        "en": "Davtashen 4th"
+      },
+      "stops": [
+        {
+          "hy": "Մառաշ",
+          "ru": "Мараш",
+          "en": "Marash"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Դավթաշեն 4-րդ թաղ.",
+          "ru": "Давташен 4-й м-н",
+          "en": "Davtashen 4th"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-46",
+      "type": "bus",
+      "number": "46",
+      "name": {
+        "hy": "Գետարգել – Էրեբունի թաղ.",
+        "ru": "Гетаргел – Эребуни",
+        "en": "Getargel – Erebuni district"
+      },
+      "from": {
+        "hy": "Գետարգել",
+        "ru": "Гетаргел",
+        "en": "Getargel"
+      },
+      "to": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "stops": [
+        {
+          "hy": "Գետարգել",
+          "ru": "Гетаргел",
+          "en": "Getargel"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-47",
+      "type": "bus",
+      "number": "47",
+      "name": {
+        "hy": "Առինջ – Եռաբլուր",
+        "ru": "Аринч – Ераблур",
+        "en": "Arinj – Yerablur"
+      },
+      "from": {
+        "hy": "Առինջ",
+        "ru": "Аринч",
+        "en": "Arinj"
+      },
+      "to": {
+        "hy": "Եռաբլուր",
+        "ru": "Ераблур",
+        "en": "Yerablur"
+      },
+      "stops": [
+        {
+          "hy": "Առինջ",
+          "ru": "Аринч",
+          "en": "Arinj"
+        },
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Եռաբլուր",
+          "ru": "Ераблур",
+          "en": "Yerablur"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-48",
+      "type": "bus",
+      "number": "48",
+      "name": {
+        "hy": "Էրեբունի թաղ. – Նուբարաշեն",
+        "ru": "Эребуни – Нубарашен",
+        "en": "Erebuni district – Nubarashen"
+      },
+      "from": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "to": {
+        "hy": "Նուբարաշեն",
+        "ru": "Нубарашен",
+        "en": "Nubarashen"
+      },
+      "stops": [
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Նուբարաշեն",
+          "ru": "Нубарашен",
+          "en": "Nubarashen"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-49",
+      "type": "bus",
+      "number": "49",
+      "name": {
+        "hy": "«Էլեկտրոն» գործարան – Շրջանցիկ թունելի թաղ.",
+        "ru": "завод «Электрон» – Район объездного тоннеля",
+        "en": "Electron Factory – Shrjantsik Tunnel"
+      },
+      "from": {
+        "hy": "«Էլեկտրոն» գործարան",
+        "ru": "завод «Электрон»",
+        "en": "Electron Factory"
+      },
+      "to": {
+        "hy": "Շրջանցիկ թունելի թաղ.",
+        "ru": "Район объездного тоннеля",
+        "en": "Shrjantsik Tunnel"
+      },
+      "stops": [
+        {
+          "hy": "«Էլեկտրոն» գործարան",
+          "ru": "завод «Электрон»",
+          "en": "Electron Factory"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շրջանցիկ թունելի թաղ.",
+          "ru": "Район объездного тоннеля",
+          "en": "Shrjantsik Tunnel"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-50",
+      "type": "bus",
+      "number": "50",
+      "name": {
+        "hy": "Ժամացույցի գործարան – Էրեբունի թաղ.",
+        "ru": "Часовой завод – Эребуни",
+        "en": "Clock Factory – Erebuni district"
+      },
+      "from": {
+        "hy": "Ժամացույցի գործարան",
+        "ru": "Часовой завод",
+        "en": "Clock Factory"
+      },
+      "to": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "stops": [
+        {
+          "hy": "Ժամացույցի գործարան",
+          "ru": "Часовой завод",
+          "en": "Clock Factory"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-51",
+      "type": "bus",
+      "number": "51",
+      "name": {
+        "hy": "Դավթաշեն 1-ին թաղ. – Զոնալ Կայան",
+        "ru": "Давташен 1-й м-н – Зональная станция",
+        "en": "Davtashen 1st – Zonal Station"
+      },
+      "from": {
+        "hy": "Դավթաշեն 1-ին թաղ.",
+        "ru": "Давташен 1-й м-н",
+        "en": "Davtashen 1st"
+      },
+      "to": {
+        "hy": "Զոնալ Կայան",
+        "ru": "Зональная станция",
+        "en": "Zonal Station"
+      },
+      "stops": [
+        {
+          "hy": "Դավթաշեն 1-ին թաղ.",
+          "ru": "Давташен 1-й м-н",
+          "en": "Davtashen 1st"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Զոնալ Կայան",
+          "ru": "Зональная станция",
+          "en": "Zonal Station"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-52",
+      "type": "bus",
+      "number": "52",
+      "name": {
+        "hy": "Հարավ-արևմտյան թաղ. – Բագրևանդ փող.",
+        "ru": "Юго-Западный м-н – ул. Багреванд",
+        "en": "South-West district – Bagrevand Str."
+      },
+      "from": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "to": {
+        "hy": "Բագրևանդ փող.",
+        "ru": "ул. Багреванд",
+        "en": "Bagrevand Str."
+      },
+      "stops": [
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Բագրևանդ փող.",
+          "ru": "ул. Багреванд",
+          "en": "Bagrevand Str."
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-53",
+      "type": "bus",
+      "number": "53",
+      "name": {
+        "hy": "Նոր Նորք 9 – Հաղթանակ թաղ.",
+        "ru": "Нор Норк 9 – м-н Ахтанак",
+        "en": "Nor Nork 9 – Haghtanak district"
+      },
+      "from": {
+        "hy": "Նոր Նորք 9",
+        "ru": "Нор Норк 9",
+        "en": "Nor Nork 9"
+      },
+      "to": {
+        "hy": "Հաղթանակ թաղ.",
+        "ru": "м-н Ахтанак",
+        "en": "Haghtanak district"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 9",
+          "ru": "Нор Норк 9",
+          "en": "Nor Nork 9"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Նորք",
+          "ru": "Норк",
+          "en": "Nork"
+        },
+        {
+          "hy": "Հաղթանակ թաղ.",
+          "ru": "м-н Ахтанак",
+          "en": "Haghtanak district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-54",
+      "type": "bus",
+      "number": "54",
+      "name": {
+        "hy": "Ավան-Առինջ – Չարբախ",
+        "ru": "Аван-Аринч – Чарбах",
+        "en": "Avan-Arinj – Charbakh"
+      },
+      "from": {
+        "hy": "Ավան-Առինջ",
+        "ru": "Аван-Аринч",
+        "en": "Avan-Arinj"
+      },
+      "to": {
+        "hy": "Չարբախ",
+        "ru": "Чарбах",
+        "en": "Charbakh"
+      },
+      "stops": [
+        {
+          "hy": "Ավան-Առինջ",
+          "ru": "Аван-Аринч",
+          "en": "Avan-Arinj"
+        },
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Չարբախ",
+          "ru": "Чарбах",
+          "en": "Charbakh"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-55",
+      "type": "bus",
+      "number": "55",
+      "name": {
+        "hy": "Նոր Նորք 2 – Նոր Խարբերդ",
+        "ru": "Нор Норк 2 – Нор Харберд",
+        "en": "Nor Nork 2 – Nor Kharberd"
+      },
+      "from": {
+        "hy": "Նոր Նորք 2",
+        "ru": "Нор Норк 2",
+        "en": "Nor Nork 2"
+      },
+      "to": {
+        "hy": "Նոր Խարբերդ",
+        "ru": "Нор Харберд",
+        "en": "Nor Kharberd"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 2",
+          "ru": "Нор Норк 2",
+          "en": "Nor Nork 2"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Նոր Խարբերդ",
+          "ru": "Нор Харберд",
+          "en": "Nor Kharberd"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-56",
+      "type": "bus",
+      "number": "56",
+      "name": {
+        "hy": "Մուշական – Հարավ-արևմտյան թաղ.",
+        "ru": "Мушакан – Юго-Западный м-н",
+        "en": "Mushakan – South-West district"
+      },
+      "from": {
+        "hy": "Մուշական",
+        "ru": "Мушакан",
+        "en": "Mushakan"
+      },
+      "to": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "stops": [
+        {
+          "hy": "Մուշական",
+          "ru": "Мушакан",
+          "en": "Mushakan"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-57",
+      "type": "bus",
+      "number": "57",
+      "name": {
+        "hy": "Աջափնյակ 15 – «Թաշիր» առևտրի կենտրոն",
+        "ru": "Аджапняк 15 – ТЦ «Ташир»",
+        "en": "Ajapnyak 15 – Tashir Trade Centre"
+      },
+      "from": {
+        "hy": "Աջափնյակ 15",
+        "ru": "Аджапняк 15",
+        "en": "Ajapnyak 15"
+      },
+      "to": {
+        "hy": "«Թաշիր» առևտրի կենտրոն",
+        "ru": "ТЦ «Ташир»",
+        "en": "Tashir Trade Centre"
+      },
+      "stops": [
+        {
+          "hy": "Աջափնյակ 15",
+          "ru": "Аджапняк 15",
+          "en": "Ajapnyak 15"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "«Թաշիր» առևտրի կենտրոն",
+          "ru": "ТЦ «Ташир»",
+          "en": "Tashir Trade Centre"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-58",
+      "type": "bus",
+      "number": "58",
+      "name": {
+        "hy": "Էրեբունի թաղ. – Ավան-Առինջ",
+        "ru": "Эребуни – Аван-Аринч",
+        "en": "Erebuni district – Avan-Arinj"
+      },
+      "from": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "to": {
+        "hy": "Ավան-Առինջ",
+        "ru": "Аван-Аринч",
+        "en": "Avan-Arinj"
+      },
+      "stops": [
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Ավան-Առինջ",
+          "ru": "Аван-Аринч",
+          "en": "Avan-Arinj"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-59",
+      "type": "bus",
+      "number": "59",
+      "name": {
+        "hy": "Քասաղ – Պարաքար",
+        "ru": "Касах – Паракар",
+        "en": "Kasagh – Parakar"
+      },
+      "from": {
+        "hy": "Քասաղ",
+        "ru": "Касах",
+        "en": "Kasagh"
+      },
+      "to": {
+        "hy": "Պարաքար",
+        "ru": "Паракар",
+        "en": "Parakar"
+      },
+      "stops": [
+        {
+          "hy": "Քասաղ",
+          "ru": "Касах",
+          "en": "Kasagh"
+        },
+        {
+          "hy": "Մաշտոց",
+          "ru": "Маштоц",
+          "en": "Mashtots"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Պարաքար",
+          "ru": "Паракар",
+          "en": "Parakar"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-60",
+      "type": "bus",
+      "number": "60",
+      "name": {
+        "hy": "Նոր Նորք 9 – Հյուսիսային ավտոկայան",
+        "ru": "Нор Норк 9 – Северный автовокзал",
+        "en": "Nor Nork 9 – Northern bus station"
+      },
+      "from": {
+        "hy": "Նոր Նորք 9",
+        "ru": "Нор Норк 9",
+        "en": "Nor Nork 9"
+      },
+      "to": {
+        "hy": "Հյուսիսային ավտոկայան",
+        "ru": "Северный автовокзал",
+        "en": "Northern bus station"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 9",
+          "ru": "Нор Норк 9",
+          "en": "Nor Nork 9"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Հյուսիսային ավտոկայան",
+          "ru": "Северный автовокзал",
+          "en": "Northern bus station"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-61",
+      "type": "bus",
+      "number": "61",
+      "name": {
+        "hy": "Էրեբունի թաղ. – Կենտրոնական ավտոկայան",
+        "ru": "Эребуни – Центральный автовокзал",
+        "en": "Erebuni district – Central bus station"
+      },
+      "from": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "to": {
+        "hy": "Կենտրոնական ավտոկայան",
+        "ru": "Центральный автовокзал",
+        "en": "Central bus station"
+      },
+      "stops": [
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Կենտրոնական ավտոկայան",
+          "ru": "Центральный автовокзал",
+          "en": "Central bus station"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-65",
+      "type": "bus",
+      "number": "65",
+      "name": {
+        "hy": "Ավան – Նազարբեկյան թաղ.",
+        "ru": "Аван – м-н Назарбекян",
+        "en": "Avan – Nazarbekyan district"
+      },
+      "from": {
+        "hy": "Ավան",
+        "ru": "Аван",
+        "en": "Avan"
+      },
+      "to": {
+        "hy": "Նազարբեկյան թաղ.",
+        "ru": "м-н Назарбекян",
+        "en": "Nazarbekyan district"
+      },
+      "stops": [
+        {
+          "hy": "Ավան",
+          "ru": "Аван",
+          "en": "Avan"
+        },
+        {
+          "hy": "Զեյթուն",
+          "ru": "Зейтун",
+          "en": "Zeytun"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Նազարբեկյան թաղ.",
+          "ru": "м-н Назарбекян",
+          "en": "Nazarbekyan district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-66",
+      "type": "bus",
+      "number": "66",
+      "name": {
+        "hy": "Գարեգին Նժդեհի հրապարակ – Մարմարաշեն",
+        "ru": "Площадь Гарегина Нждеги – Мармарашен",
+        "en": "Garegin Nzhdeh Sq. – Marmarashen"
+      },
+      "from": {
+        "hy": "Գարեգին Նժդեհի հրապարակ",
+        "ru": "Площадь Гарегина Нждеги",
+        "en": "Garegin Nzhdeh Sq."
+      },
+      "to": {
+        "hy": "Մարմարաշեն",
+        "ru": "Мармарашен",
+        "en": "Marmarashen"
+      },
+      "stops": [
+        {
+          "hy": "Գարեգին Նժդեհի հրապարակ",
+          "ru": "Площадь Гарегина Нждеги",
+          "en": "Garegin Nzhdeh Sq."
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Մարմարաշեն",
+          "ru": "Мармарашен",
+          "en": "Marmarashen"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-67",
+      "type": "bus",
+      "number": "67",
+      "name": {
+        "hy": "Նազարբեկյան թաղ. – Էրեբունի թաղ.",
+        "ru": "м-н Назарбекян – Эребуни",
+        "en": "Nazarbekyan district – Erebuni district"
+      },
+      "from": {
+        "hy": "Նազարբեկյան թաղ.",
+        "ru": "м-н Назарбекян",
+        "en": "Nazarbekyan district"
+      },
+      "to": {
+        "hy": "Էրեբունի թաղ.",
+        "ru": "Эребуни",
+        "en": "Erebuni district"
+      },
+      "stops": [
+        {
+          "hy": "Նազարբեկյան թաղ.",
+          "ru": "м-н Назарбекян",
+          "en": "Nazarbekyan district"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-74",
+      "type": "bus",
+      "number": "74",
+      "name": {
+        "hy": "Դավթաշեն 4-րդ թաղ. – Էրեբունի թանգարան",
+        "ru": "Давташен 4-й м-н – Музей Эребуни",
+        "en": "Davtashen 4th – Erebuni Museum"
+      },
+      "from": {
+        "hy": "Դավթաշեն 4-րդ թաղ.",
+        "ru": "Давташен 4-й м-н",
+        "en": "Davtashen 4th"
+      },
+      "to": {
+        "hy": "Էրեբունի թանգարան",
+        "ru": "Музей Эребуни",
+        "en": "Erebuni Museum"
+      },
+      "stops": [
+        {
+          "hy": "Դավթաշեն 4-րդ թաղ.",
+          "ru": "Давташен 4-й м-н",
+          "en": "Davtashen 4th"
+        },
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        },
+        {
+          "hy": "Էրեբունի թանգարան",
+          "ru": "Музей Эребуни",
+          "en": "Erebuni Museum"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-77",
+      "type": "bus",
+      "number": "77",
+      "name": {
+        "hy": "Հաղթանակ թաղ. – Նորք",
+        "ru": "м-н Ахтанак – Норк",
+        "en": "Haghtanak district – Nork"
+      },
+      "from": {
+        "hy": "Հաղթանակ թաղ.",
+        "ru": "м-н Ахтанак",
+        "en": "Haghtanak district"
+      },
+      "to": {
+        "hy": "Նորք",
+        "ru": "Норк",
+        "en": "Nork"
+      },
+      "stops": [
+        {
+          "hy": "Հաղթանակ թաղ.",
+          "ru": "м-н Ахтанак",
+          "en": "Haghtanak district"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Նորք",
+          "ru": "Норк",
+          "en": "Nork"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-97",
+      "type": "bus",
+      "number": "97",
+      "name": {
+        "hy": "Նուբարաշեն – Նոր Նորք 1",
+        "ru": "Нубарашен – Нор Норк 1",
+        "en": "Nubarashen – Nor Nork 1"
+      },
+      "from": {
+        "hy": "Նուբարաշեն",
+        "ru": "Нубарашен",
+        "en": "Nubarashen"
+      },
+      "to": {
+        "hy": "Նոր Նորք 1",
+        "ru": "Нор Норк 1",
+        "en": "Nor Nork 1"
+      },
+      "stops": [
+        {
+          "hy": "Նուբարաշեն",
+          "ru": "Нубарашен",
+          "en": "Nubarashen"
+        },
+        {
+          "hy": "Էրեբունի թաղ.",
+          "ru": "Эребуни",
+          "en": "Erebuni district"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Նոր Նորք 1",
+          "ru": "Нор Норк 1",
+          "en": "Nor Nork 1"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-99",
+      "type": "bus",
+      "number": "99",
+      "name": {
+        "hy": "Հարավ-արևմտյան թաղ. – Պրոթեզաշինական կենտրոն",
+        "ru": "Юго-Западный м-н – Протезный центр",
+        "en": "South-West district – Prosthesis Centre"
+      },
+      "from": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "to": {
+        "hy": "Պրոթեզաշինական կենտրոն",
+        "ru": "Протезный центр",
+        "en": "Prosthesis Centre"
+      },
+      "stops": [
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Պրոթեզաշինական կենտրոն",
+          "ru": "Протезный центр",
+          "en": "Prosthesis Centre"
+        }
+      ],
+      "schedule": {
+        "first": "06:30",
+        "last": "22:30",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "bus-100",
+      "type": "bus",
+      "number": "100",
+      "name": {
+        "hy": "Զվարթնոց օդանավակայան – Բարեկամություն",
+        "ru": "Аэропорт Звартноц – Барекамутюн",
+        "en": "Zvartnots Airport – Barekamutyun"
+      },
+      "from": {
+        "hy": "Զվարթնոց օդանավակայան",
+        "ru": "Аэропорт Звартноц",
+        "en": "Zvartnots Airport"
+      },
+      "to": {
+        "hy": "Բարեկամություն",
+        "ru": "Барекамутюн",
+        "en": "Barekamutyun"
+      },
+      "stops": [
+        {
+          "hy": "Զվարթնոց օդանավակայան",
+          "ru": "Аэропорт Звартноц",
+          "en": "Zvartnots Airport"
+        },
+        {
+          "hy": "Արշակունյաց պ.",
+          "ru": "пр. Аршакуняц",
+          "en": "Arshakunyats Ave."
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Մաշտոց պ. (Բարեկամության մետրո)",
+          "ru": "пр. Маштоца (метро Барекамутюн)",
+          "en": "Mashtots Ave. (Barekamutyun metro)"
+        },
+        {
+          "hy": "Բարեկամություն",
+          "ru": "Барекамутюн",
+          "en": "Barekamutyun"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "21:00",
+        "interval_min": {
+          "peak": 30,
+          "off_peak": 45
+        },
+        "notes": {
+          "hy": "Օդանավակայանի էժան երթուղի։ Ուղեվարձ՝ 300 դրամ։",
+          "ru": "Самый дешёвый маршрут в аэропорт. Стоимость: 300 драм.",
+          "en": "Cheapest airport route. Fare: 300 AMD."
+        }
+      }
+    },
+    {
+      "id": "bus-201",
+      "type": "bus",
+      "number": "201",
+      "name": {
+        "hy": "Զվարթնոց օդանավակայան – Երիտասարդական",
+        "ru": "Аэропорт Звартноц – Еритасардакан",
+        "en": "Zvartnots Airport – Yeritasardakan"
+      },
+      "from": {
+        "hy": "Զվարթնոց օդանավակայան",
+        "ru": "Аэропорт Звартноц",
+        "en": "Zvartnots Airport"
+      },
+      "to": {
+        "hy": "Երիտասարդական",
+        "ru": "Еритасардакан",
+        "en": "Yeritasardakan"
+      },
+      "stops": [
+        {
+          "hy": "Զվարթնոց օդանավակայան",
+          "ru": "Аэропорт Звартноц",
+          "en": "Zvartnots Airport"
+        },
+        {
+          "hy": "Արշակունյաց պ.",
+          "ru": "пр. Аршакуняц",
+          "en": "Arshakunyats Ave."
+        },
+        {
+          "hy": "Մաշտոց պողոտա",
+          "ru": "проспект Маштоца",
+          "en": "Mashtots Ave."
+        },
+        {
+          "hy": "Երիտասարդական",
+          "ru": "Еритасардакан",
+          "en": "Yeritasardakan"
+        },
+        {
+          "hy": "Երիտասարդական",
+          "ru": "Еритасардакан",
+          "en": "Yeritasardakan"
+        }
+      ],
+      "schedule": {
+        "first": "00:00",
+        "last": "23:59",
+        "interval_min": {
+          "peak": 30,
+          "off_peak": 60
+        },
+        "notes": {
+          "hy": "24/7 երթուղի օդանավակայան։",
+          "ru": "Круглосуточный маршрут в аэропорт.",
+          "en": "24/7 service to the airport."
+        }
+      }
+    },
+    {
+      "id": "minibus-21",
+      "type": "minibus",
+      "number": "21",
+      "name": {
+        "hy": "Սարի թաղ – Զորավար Անդրանիկ",
+        "ru": "Сари Тах – Зоравар Андраник",
+        "en": "Sari Tagh – Zoravar Andranik"
+      },
+      "from": {
+        "hy": "Սարի թաղ",
+        "ru": "Сари Тах",
+        "en": "Sari Tagh"
+      },
+      "to": {
+        "hy": "Զորավար Անդրանիկ",
+        "ru": "Зоравар Андраник",
+        "en": "Zoravar Andranik"
+      },
+      "stops": [
+        {
+          "hy": "Սարի թաղ",
+          "ru": "Сари Тах",
+          "en": "Sari Tagh"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Զորավար Անդրանիկ",
+          "ru": "Зоравар Андраник",
+          "en": "Zoravar Andranik"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-22",
+      "type": "minibus",
+      "number": "22",
+      "name": {
+        "hy": "Սպանդարյան կայարան – Հարավ-արևմտյան թաղ.",
+        "ru": "ст. Спандарян – Юго-Западный м-н",
+        "en": "Spandaryan Station – South-West district"
+      },
+      "from": {
+        "hy": "Սպանդարյան կայարան",
+        "ru": "ст. Спандарян",
+        "en": "Spandaryan Station"
+      },
+      "to": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "stops": [
+        {
+          "hy": "Սպանդարյան կայարան",
+          "ru": "ст. Спандарян",
+          "en": "Spandaryan Station"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-24",
+      "type": "minibus",
+      "number": "24",
+      "name": {
+        "hy": "Նորագյուղ – Մալխասյանց փող.",
+        "ru": "Норагюх – ул. Малхасянц",
+        "en": "Noragyugh – Malkhasyants Str."
+      },
+      "from": {
+        "hy": "Նորագյուղ",
+        "ru": "Норагюх",
+        "en": "Noragyugh"
+      },
+      "to": {
+        "hy": "Մալխասյանց փող.",
+        "ru": "ул. Малхасянц",
+        "en": "Malkhasyants Str."
+      },
+      "stops": [
+        {
+          "hy": "Նորագյուղ",
+          "ru": "Норагюх",
+          "en": "Noragyugh"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Մալխասյանց փող.",
+          "ru": "ул. Малхасянц",
+          "en": "Malkhasyants Str."
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-26",
+      "type": "minibus",
+      "number": "26",
+      "name": {
+        "hy": "Լուկաշին փող. – Նոր Նորք 1",
+        "ru": "ул. Лукашина – Нор Норк 1",
+        "en": "Lukashin Str. – Nor Nork 1"
+      },
+      "from": {
+        "hy": "Լուկաշին փող.",
+        "ru": "ул. Лукашина",
+        "en": "Lukashin Str."
+      },
+      "to": {
+        "hy": "Նոր Նորք 1",
+        "ru": "Нор Норк 1",
+        "en": "Nor Nork 1"
+      },
+      "stops": [
+        {
+          "hy": "Լուկաշին փող.",
+          "ru": "ул. Лукашина",
+          "en": "Lukashin Str."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Նոր Նորք 1",
+          "ru": "Нор Норк 1",
+          "en": "Nor Nork 1"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-36",
+      "type": "minibus",
+      "number": "36",
+      "name": {
+        "hy": "Հալաբյան – Կոմիտաս",
+        "ru": "Алабян – Комитас",
+        "en": "Halabyan – Komitas"
+      },
+      "from": {
+        "hy": "Հալաբյան",
+        "ru": "Алабян",
+        "en": "Halabyan"
+      },
+      "to": {
+        "hy": "Կոմիտաս",
+        "ru": "Комитас",
+        "en": "Komitas"
+      },
+      "stops": [
+        {
+          "hy": "Հալաբյան",
+          "ru": "Алабян",
+          "en": "Halabyan"
+        },
+        {
+          "hy": "Բարեկամություն",
+          "ru": "Барекамутюн",
+          "en": "Barekamutyun"
+        },
+        {
+          "hy": "Կոմիտաս",
+          "ru": "Комитас",
+          "en": "Komitas"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-42",
+      "type": "minibus",
+      "number": "42",
+      "name": {
+        "hy": "Հարավ-արևմտյան թաղ. – «Գրանդ Քենդի» գործարան",
+        "ru": "Юго-Западный м-н – фабрика «Гранд Кэнди»",
+        "en": "South-West district – Grand Candy Factory"
+      },
+      "from": {
+        "hy": "Հարավ-արևմտյան թաղ.",
+        "ru": "Юго-Западный м-н",
+        "en": "South-West district"
+      },
+      "to": {
+        "hy": "«Գրանդ Քենդի» գործարան",
+        "ru": "фабрика «Гранд Кэнди»",
+        "en": "Grand Candy Factory"
+      },
+      "stops": [
+        {
+          "hy": "Հարավ-արևմտյան թաղ.",
+          "ru": "Юго-Западный м-н",
+          "en": "South-West district"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "«Գրանդ Քենդի» գործարան",
+          "ru": "фабрика «Гранд Кэнди»",
+          "en": "Grand Candy Factory"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-48",
+      "type": "minibus",
+      "number": "48",
+      "name": {
+        "hy": "Զավարյան փող. – Սարի թաղ",
+        "ru": "ул. Заваряна – Сари Тах",
+        "en": "Zavaryan Str. – Sari Tagh"
+      },
+      "from": {
+        "hy": "Զավարյան փող.",
+        "ru": "ул. Заваряна",
+        "en": "Zavaryan Str."
+      },
+      "to": {
+        "hy": "Սարի թաղ",
+        "ru": "Сари Тах",
+        "en": "Sari Tagh"
+      },
+      "stops": [
+        {
+          "hy": "Զավարյան փող.",
+          "ru": "ул. Заваряна",
+          "en": "Zavaryan Str."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Սարի թաղ",
+          "ru": "Сари Тах",
+          "en": "Sari Tagh"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-62",
+      "type": "minibus",
+      "number": "62",
+      "name": {
+        "hy": "Քանաքեռ ՋԷԿ – Քաղաքապետարան",
+        "ru": "Канакер ТЭЦ – Мэрия",
+        "en": "Kanaker TETs – Yerevan Municipality"
+      },
+      "from": {
+        "hy": "Քանաքեռ ՋԷԿ",
+        "ru": "Канакер ТЭЦ",
+        "en": "Kanaker TETs"
+      },
+      "to": {
+        "hy": "Քաղաքապետարան",
+        "ru": "Мэрия",
+        "en": "Yerevan Municipality"
+      },
+      "stops": [
+        {
+          "hy": "Քանաքեռ ՋԷԿ",
+          "ru": "Канакер ТЭЦ",
+          "en": "Kanaker TETs"
+        },
+        {
+          "hy": "Արաբկիր",
+          "ru": "Арабкир",
+          "en": "Arabkir"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Քաղաքապետարան",
+          "ru": "Мэрия",
+          "en": "Yerevan Municipality"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-64",
+      "type": "minibus",
+      "number": "64",
+      "name": {
+        "hy": "Նոր Նորք 8 – Երևանի երկաթուղային կայարան",
+        "ru": "Нор Норк 8 – Ереванский ж/д вокзал",
+        "en": "Nor Nork 8 – Yerevan railway station"
+      },
+      "from": {
+        "hy": "Նոր Նորք 8",
+        "ru": "Нор Норк 8",
+        "en": "Nor Nork 8"
+      },
+      "to": {
+        "hy": "Երևանի երկաթուղային կայարան",
+        "ru": "Ереванский ж/д вокзал",
+        "en": "Yerevan railway station"
+      },
+      "stops": [
+        {
+          "hy": "Նոր Նորք 8",
+          "ru": "Нор Норк 8",
+          "en": "Nor Nork 8"
+        },
+        {
+          "hy": "Գայի պողոտա",
+          "ru": "пр. Гая",
+          "en": "Gai Ave."
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Երևանի երկաթուղային կայարան",
+          "ru": "Ереванский ж/д вокзал",
+          "en": "Yerevan railway station"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-67",
+      "type": "minibus",
+      "number": "67",
+      "name": {
+        "hy": "Ներքին Չարբախ – «Աստղիկ» բժշկ. կենտրոն",
+        "ru": "Нижний Чарбах – мед. центр «Астхик»",
+        "en": "Nerkin Charbakh – Astghik Medical Center"
+      },
+      "from": {
+        "hy": "Ներքին Չարբախ",
+        "ru": "Нижний Чарбах",
+        "en": "Nerkin Charbakh"
+      },
+      "to": {
+        "hy": "«Աստղիկ» բժշկ. կենտրոն",
+        "ru": "мед. центр «Астхик»",
+        "en": "Astghik Medical Center"
+      },
+      "stops": [
+        {
+          "hy": "Ներքին Չարբախ",
+          "ru": "Нижний Чарбах",
+          "en": "Nerkin Charbakh"
+        },
+        {
+          "hy": "Շենգավիթ",
+          "ru": "Шенгавит",
+          "en": "Shengavit"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "«Աստղիկ» բժշկ. կենտրոն",
+          "ru": "мед. центр «Астхик»",
+          "en": "Astghik Medical Center"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-75",
+      "type": "minibus",
+      "number": "75",
+      "name": {
+        "hy": "Էներգետիկների Բնավան – Քաղաքի պանթեոն",
+        "ru": "Посёлок Энергетиков – Городской пантеон",
+        "en": "Energetikneri Banavan – City Pantheon"
+      },
+      "from": {
+        "hy": "Էներգետիկների Բնավան",
+        "ru": "Посёлок Энергетиков",
+        "en": "Energetikneri Banavan"
+      },
+      "to": {
+        "hy": "Քաղաքի պանթեոն",
+        "ru": "Городской пантеон",
+        "en": "City Pantheon"
+      },
+      "stops": [
+        {
+          "hy": "Էներգետիկների Բնավան",
+          "ru": "Посёлок Энергетиков",
+          "en": "Energetikneri Banavan"
+        },
+        {
+          "hy": "Հանրապետության հրապարակ",
+          "ru": "Площадь Республики",
+          "en": "Republic Square"
+        },
+        {
+          "hy": "Քաղաքի պանթեոն",
+          "ru": "Городской пантеон",
+          "en": "City Pantheon"
+        }
+      ],
+      "schedule": {
+        "first": "07:00",
+        "last": "22:00",
+        "interval_min": {
+          "peak": 10,
+          "off_peak": 20
+        }
+      }
+    },
+    {
+      "id": "minibus-259-gyumri",
+      "type": "minibus",
+      "number": "259",
+      "name": {
+        "hy": "Կիլիկիա ավտոկայան – Գյումրի",
+        "ru": "Автовокзал «Киликия» – Гюмри",
+        "en": "Kilikia bus station – Gyumri"
+      },
+      "from": {
+        "hy": "Կիլիկիա ավտոկայան",
+        "ru": "Автовокзал «Киликия»",
+        "en": "Kilikia bus station"
+      },
+      "to": {
+        "hy": "Գյումրի",
+        "ru": "Гюмри",
+        "en": "Gyumri"
+      },
+      "stops": [
+        {
+          "hy": "Կիլիկիա ավտոկայան",
+          "ru": "Автовокзал «Киликия»",
+          "en": "Kilikia bus station"
+        },
+        {
+          "hy": "Աշտարակ",
+          "ru": "Аштарак",
+          "en": "Ashtarak"
+        },
+        {
+          "hy": "Սպիտակ",
+          "ru": "Спитак",
+          "en": "Spitak"
+        },
+        {
+          "hy": "Գյումրի",
+          "ru": "Гюмри",
+          "en": "Gyumri"
+        }
+      ],
+      "schedule": {
+        "first": "08:00",
+        "last": "18:00",
+        "interval_min": {
+          "peak": 60,
+          "off_peak": 120
+        },
+        "notes": {
+          "hy": "Միջքաղաքային։ Ուղեվարձ՝ ~2500 դրամ, ~2 ժամ։",
+          "ru": "Междугородний. ~2500 драм, ~2 ч.",
+          "en": "Intercity. ~2500 AMD, ~2h."
+        }
+      }
+    },
+    {
+      "id": "minibus-266-dilijan",
+      "type": "minibus",
+      "number": "266",
+      "name": {
+        "hy": "Հյուսիսային ավտոկայան – Դիլիջան",
+        "ru": "Северный автовокзал – Дилижан",
+        "en": "Northern bus station – Dilijan"
+      },
+      "from": {
+        "hy": "Հյուսիսային ավտոկայան",
+        "ru": "Северный автовокзал",
+        "en": "Northern bus station"
+      },
+      "to": {
+        "hy": "Դիլիջան",
+        "ru": "Дилижан",
+        "en": "Dilijan"
+      },
+      "stops": [
+        {
+          "hy": "Հյուսիսային ավտոկայան",
+          "ru": "Северный автовокзал",
+          "en": "Northern bus station"
+        },
+        {
+          "hy": "Սևան",
+          "ru": "Севан",
+          "en": "Sevan"
+        },
+        {
+          "hy": "Դիլիջան",
+          "ru": "Дилижан",
+          "en": "Dilijan"
+        }
+      ],
+      "schedule": {
+        "first": "09:00",
+        "last": "18:00",
+        "interval_min": {
+          "peak": 60,
+          "off_peak": 120
+        },
+        "notes": {
+          "hy": "Միջքաղաքային։ Ուղեվարձ՝ ~1500 դրամ։",
+          "ru": "Междугородний. ~1500 драм.",
+          "en": "Intercity. ~1500 AMD."
+        }
+      }
+    },
+    {
+      "id": "minibus-sevan",
+      "type": "minibus",
+      "number": "Sevan",
+      "name": {
+        "hy": "Հյուսիսային ավտոկայան – Սևան",
+        "ru": "Северный автовокзал – Севан",
+        "en": "Northern bus station – Sevan"
+      },
+      "from": {
+        "hy": "Հյուսիսային ավտոկայան",
+        "ru": "Северный автовокзал",
+        "en": "Northern bus station"
+      },
+      "to": {
+        "hy": "Սևան",
+        "ru": "Севан",
+        "en": "Sevan"
+      },
+      "stops": [
+        {
+          "hy": "Հյուսիսային ավտոկայան",
+          "ru": "Северный автовокзал",
+          "en": "Northern bus station"
+        },
+        {
+          "hy": "Աբովյան",
+          "ru": "Абовян",
+          "en": "Abovyan"
+        },
+        {
+          "hy": "Սևան",
+          "ru": "Севан",
+          "en": "Sevan"
+        }
+      ],
+      "schedule": {
+        "first": "08:00",
+        "last": "19:00",
+        "interval_min": {
+          "peak": 30,
+          "off_peak": 60
+        },
+        "notes": {
+          "hy": "Միջքաղաքային, ուղեվարձ՝ ~1500 դրամ։",
+          "ru": "Междугородний, ~1500 драм.",
+          "en": "Intercity, ~1500 AMD."
+        }
+      }
+    }
+  ]
+}
